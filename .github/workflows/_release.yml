@@ -8,6 +8,11 @@ on:
       dry-run:
         type: boolean
         default: false
+    secrets:
+      # Passed to npm as NODE_AUTH_TOKEN by the release step. GITHUB_TOKEN needs no entry:
+      # it is always in the secrets context.
+      NPM_TOKEN:
+        required: false
 
 jobs:
   release:

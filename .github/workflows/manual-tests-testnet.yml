@@ -79,4 +79,7 @@ jobs:
       ignore-scripts: ${{ inputs.ignore-scripts }}
       node: ${{ matrix.node }}
       version: ${{ matrix.version }}
-    secrets: inherit
+    secrets:
+      SNF_NODE_URL: ${{ secrets.SNF_NODE_URL }}
+      TEST_ACCOUNT_PRIVATE_KEY: ${{ secrets.TEST_ACCOUNT_PRIVATE_KEY }}
+      TEST_ACCOUNT_ADDRESS: ${{ secrets.TEST_ACCOUNT_ADDRESS }}
